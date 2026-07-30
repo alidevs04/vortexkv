@@ -1,0 +1,6 @@
+build/
+build_asan/
+*.o
+*.a
+*.d
+build_fuzz/
